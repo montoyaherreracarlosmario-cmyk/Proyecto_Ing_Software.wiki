@@ -11,9 +11,3 @@
 <img width="100%" alt="Secuencia_contrato_inmobiliaria (1)" src="https://github.com/user-attachments/assets/8f9e810d-3b0b-4d48-821e-56e4d623ca85" />
 
 
-
-
-## Secuencia - E-R
-
-<img width="1024" height="518" alt="image" src="https://github.com/user-attachments/assets/491e9dea-1369-42b7-9abf-a59bfdd93b88" />
-
